@@ -41,6 +41,7 @@ jobs:
       - run: npm run build
       # Refuse to publish if any page lacks its Content Security Policy.
       - run: node scripts/csp.mjs --check
+      - run: node scripts/external-links.mjs --check
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist

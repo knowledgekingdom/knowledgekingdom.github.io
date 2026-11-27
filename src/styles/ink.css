@@ -43,3 +43,8 @@
   :root:not([data-motion='auto']) :is(.prose h2, .prose h3, .opening-title, .contents > h2, .related > h2, .sources h2, .home-section h2) { animation: none !important; }
 }
 :root[data-motion='reduce'] :is(.prose, .ref-text, .sources-intro, .support-note, .site-footer) a:hover, :root[data-motion='reduce'] :is(.prose h2, .prose h3, .opening-title, .contents > h2, .related > h2, .sources h2, .home-section h2) { animation: none !important; }
+
+/* A link that leaves the site (it opens in a new tab; scripts/external-links.mjs adds the arrow). */
+.ext { display: inline; margin-left: .1em; font-size: .85em; text-decoration: none; opacity: .75; font-family: var(--font-sans); }
+a:hover > .ext { opacity: 1; }
+@media print { .ext { display: none; } }
